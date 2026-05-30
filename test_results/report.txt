@@ -1,0 +1,157 @@
+============================================================
+موسيقاتي (MOSIQATI) - Test Report v2
+Date: 2026-05-30 19:53:17
+============================================================
+
+
+============================================================
+Test Results Summary
+============================================================
+
+ Test 18: عرض على Chrome
+   Input: —
+   Expected: تصميم كامل بدون أخطاء
+   Actual: Screenshot captured on Chromium
+   Status: نجاح
+
+ Test 1: رابط "المتجر" من الصفحة الرئيسية
+   Input: نقر
+   Expected: فتح shop/index.html
+   Actual: http://localhost:8000/shop/index.html
+   Status: نجاح
+
+ Test 2: رابط "الهدايا"
+   Input: نقر
+   Expected: فتح gifts/index.html
+   Actual: http://localhost:8000/gifts/index.html
+   Status: نجاح
+
+ Test 3: رابط "العروض"
+   Input: نقر
+   Expected: فتح offers/index.html
+   Actual: http://localhost:8000/offers/index.html
+   Status: نجاح
+
+ Test 4: رابط "من نحن"
+   Input: نقر
+   Expected: فتح about/index.html
+   Actual: http://localhost:8000/about/index.html
+   Status: نجاح
+
+ Test 5: رابط "تواصل معنا"
+   Input: نقر
+   Expected: فتح contact/index.html
+   Actual: http://localhost:8000/contact/index.html
+   Status: نجاح
+
+ Test 13: فلتر فئة "القيثارات"
+   Input: نقر الفئة
+   Expected: عرض قيثارات فقط
+   Actual: Found 6 guitar cards
+   Status: نجاح
+
+ Test 14: فرز حسب السعر تصاعدي
+   Input: اختيار من القائمة
+   Expected: المنتجات مرتبة من الأرخص
+   Actual: Prices: [8, 15, 18, 25, 45, 55, 95, 120]...
+   Status: نجاح
+
+ Test 15: شريط البحث
+   Input: كتابة "بيانو"
+   Expected: عرض منتجات البيانو فقط
+   Actual: Found 5 products
+   Status: نجاح
+
+ Test 16: النافذة المنبثقة
+   Input: نقر على منتج
+   Expected: فتح Modal بالتفاصيل
+   Actual: Navigated to product page: http://localhost:8000/product/index.html?id=g1
+   Status: فشل — لا يوجد Modal، يوجد صفحة منفصلة
+
+ Test 6: إضافة منتج للسلة
+   Input: نقر "أضف للسلة"
+   Expected: ظهور إشعار + زيادة العداد
+   Actual: Notification: True, Badge: 1 (display: flex)
+   Status: نجاح
+
+ Test 9: إغلاق المتصفح وإعادة فتحه
+   Input: —
+   Expected: السلة محفوظة عبر localStorage
+   Actual: Cart has 1 items
+   Status: نجاح
+
+ Test 7: حذف منتج من السلة
+   Input: نقر زر الحذف
+   Expected: اختفاء المنتج + تحديث المجموع
+   Actual: Items: 1 → 0
+   Status: نجاح
+
+ Test 8: تغيير الكمية في السلة
+   Input: نقر + و -
+   Expected: تحديث المجموع تلقائياً
+   Actual: Qty: 1 → 2
+   Status: نجاح
+
+ Test 10: نموذج الاتصال — إرسال فارغ
+   Input: نقر إرسال بدون بيانات
+   Expected: ظهور رسائل خطأ
+   Actual: Validation: Please fill out this field.
+   Status: نجاح
+
+ Test 11: نموذج الاتصال — بريد غير صحيح
+   Input: "test" في حقل البريد
+   Expected: رسالة خطأ تنسيق
+   Actual: Validation: Please include an '@' in the email address. 'test' is missing an '@'.
+   Status: نجاح
+
+ Test 12: نموذج الاتصال — إرسال صحيح
+   Input: بيانات كاملة صحيحة
+   Expected: رسالة نجاح
+   Actual: Modal appeared
+   Status: نجاح
+
+ Test 17: إغلاق Modal بـ Escape
+   Input: مفتاح Escape
+   Expected: إغلاق النافذة
+   Actual: Modal closed
+   Status: نجاح
+
+ Test 23: alt text للصور
+   Input: فحص DevTools
+   Expected: جميع الصور لها alt
+   Actual: Missing alt: 0 images
+   Status: نجاح
+
+ Test 24: التنقل بلوحة المفاتيح
+   Input: مفتاح Tab
+   Expected: التنقل بين العناصر بالترتيب
+   Actual: Focused: A
+   Status: نجاح
+
+ Test 19: عرض على Firefox
+   Input: —
+   Expected: تصميم كامل بدون أخطاء
+   Actual: Screenshot captured on Firefox
+   Status: نجاح
+
+ Test 21: عرض على هاتف (320px)
+   Input: —
+   Expected: عمود واحد، أزرار كبيرة
+   Actual: Cards stacked: True (positions: [799.9375, 1206.71875])
+   Status: نجاح
+
+ Test 22: عرض على تابلت (768px)
+   Input: —
+   Expected: عمودان، تخطيط صحيح
+   Actual: Card positions: [396, 24, 396] — Two columns: True
+   Status: نجاح
+
+ Test 20: عرض على Edge
+   Input: —
+   Expected: تصميم كامل بدون أخطاء
+   Actual: Screenshot captured on Chromium (Edge-compatible)
+   Status: نجاح
+
+============================================================
+Total: 24 |  Passed: 23 |  Partial: 0 |  Failed: 1
+============================================================

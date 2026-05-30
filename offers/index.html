@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="عروض وخصومات موسيقاتي - خصومات تصل إلى 35% على الآلات الموسيقية.">
+  <title>العروض | موسيقاتي — MOSIQATI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="logo">
+      <img src="../assets/images/mosiqati_logo.png" alt="موسيقاتي">
+      <span>MOSIQATI</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">الرئيسية</a></li>
+      <li><a href="../shop/index.html">المتجر</a></li>
+      <li><a href="../gifts/index.html">الهدايا</a></li>
+      <li><a href="./index.html" class="active">العروض</a></li>
+      <li><a href="../about/index.html">من نحن</a></li>
+      <li><a href="../contact/index.html">تواصل معنا</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" id="sound-toggle" class="cart-btn" style="margin-right:8px;" title="كتم الصوت" aria-label="تبديل الصوت">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        </svg>
+      </a>
+      <a href="../cart/index.html" class="cart-btn" aria-label="سلة التسوق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 2L6 7H3L5.5 20H18.5L21 7H18L15 2H9Z"/>
+          <path d="M9 11V17M15 11V17"/>
+        </svg>
+        <span class="cart-count" style="display:none">0</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO MINI ===== -->
+<div class="hero-mini">
+  <div class="container">
+    <h1>العروض والتخفيضات</h1>
+    <p class="breadcrumb"><a href="../index.html">الرئيسية</a> / العروض</p>
+  </div>
+</div>
+
+<!-- ===== OFFERS ===== -->
+<section>
+  <div class="container">
+    <!-- Stats -->
+    <div class="offers-stats">
+      <div class="offer-stat-card">
+        <div class="offer-stat-value">15%</div>
+        <div class="offer-stat-label">خصم على آلات النفخ</div>
+      </div>
+      <div class="offer-stat-card">
+        <div class="offer-stat-value">20%</div>
+        <div class="offer-stat-label">خصم على الكيبورد والبيانو</div>
+      </div>
+      <div class="offer-stat-card">
+        <div class="offer-stat-value">35%</div>
+        <div class="offer-stat-label">خصم على الإكسسوارات</div>
+      </div>
+      <div class="offer-stat-card">
+        <div class="offer-stat-value">10%</div>
+        <div class="offer-stat-label">خصم إضافي للأعضاء</div>
+      </div>
+    </div>
+
+    <div class="section-header">
+      <h2 class="section-title">المنتجات <span class="accent">المخفضة</span></h2>
+    </div>
+
+    <div class="products-grid" id="offers-grid"></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="../assets/images/mosiqati_logo.png" alt="موسيقاتي">
+          <span>موسيقاتي</span>
+        </div>
+        <p>الوجهة الأولى للآلات الموسيقية في الأردن منذ 2026. نقدم أفضل الماركات العالمية بأسعار منافسة وخدمة عملاء ممتازة.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <a href="../index.html">الرئيسية</a>
+        <a href="../shop/index.html">المتجر</a>
+        <a href="../about/index.html">من نحن</a>
+        <a href="../contact/index.html">تواصل معنا</a>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="../shop/index.html?cat=guitars">قيثارات</a>
+        <a href="../shop/index.html?cat=piano">بيانو</a>
+        <a href="../shop/index.html?cat=drums">طبول</a>
+        <a href="../shop/index.html?cat=studio">معدات استوديو</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 موسيقاتي (MOSIQATI). جميع الحقوق محفوظة.</p>
+      <p style="margin-top: 8px; font-size: 0.8rem; opacity: 0.8;">تصميم وتطوير الموقع: <strong>تيم سامر الشرباتي</strong></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== MODAL ===== -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <h2 class="modal-title" id="modal-title">عنوان</h2>
+    <p class="modal-message" id="modal-message">الرسالة</p>
+    <button class="btn btn-primary" style="width:100%; justify-content:center; margin-top:20px;" onclick="closeModal()">حسناً</button>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Products with originalPrice (discounted items)
+    const discounted = PRODUCTS.filter(p => p.originalPrice);
+    document.getElementById('offers-grid').innerHTML = discounted.map(renderProductCard).join('');
+  });
+</script>
+
+</body>
+</html>
